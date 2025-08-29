@@ -1,0 +1,28 @@
+1. open gitbash and navigate to the project
+
+after navigating to the project file write these lines in the gitbash:
+2. git init
+
+3. git add .
+
+4. git commit -m "initial commit"
+
+if github didnt recognize you then run these commands:
+git config --global user.name "example"
+git config --global user.email "example@example.com"
+
+5. git branch -M main
+
+6. git remote add origin "repository link"
+
+7. git push -u origin main
+
+to make changes in the current project run these lines in the gitbash:
+
+1. git add .
+
+2. git commit -m "updated some code, fixed some bugs"
+
+3. git pull origin main --rebase
+
+4. git push origin main
